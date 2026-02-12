@@ -1,0 +1,27 @@
+First Name,Gender,Start Date,Last Login Time,Salary,Bonus %,Senior Management,Team,pct_dpt_salary,pct_dpt_salary
+Thomas,Male,3/31/1996,6:53 AM,61933,4.17,true,,1.59,1.59
+,Male,6/14/2012,4:19 PM,125792,5.042,,,3.22,3.22
+,Male,8/21/1998,2:27 PM,122340,6.417,,,3.13,3.13
+Christopher,Male,4/22/2000,10:15 AM,37919,11.449,false,,0.97,0.97
+Jonathan,Male,7/17/2009,8:15 AM,130581,16.736,true,,3.35,3.35
+Michael,Male,1/24/2002,3:04 AM,43586,12.659,false,,1.12,1.12
+Jeremy,Male,6/14/1988,6:20 PM,129460,13.657,true,,3.32,3.32
+Bobby,Male,3/31/1996,5:40 PM,112117,6.338,false,,2.87,2.87
+Edward,Male,8/4/1989,6:06 AM,66067,10.957,true,,1.69,1.69
+Jason,Male,11/20/1998,2:54 PM,69244,6.22,true,,1.77,1.77
+Chris,Male,12/12/2006,1:57 AM,71642,1.496,false,,1.84,1.84
+Richard,Male,7/4/1997,11:47 AM,47647,18.787,true,,1.22,1.22
+Jimmy,Male,11/19/2013,7:29 PM,63549,19.624,false,,1.63,1.63
+Peter,Male,2/22/2003,9:09 AM,56580,8.411,true,,1.45,1.45
+Harry,Male,1/27/1985,8:18 PM,65482,18.089,false,,1.68,1.68
+Carl,Male,3/30/1987,5:59 PM,75598,19.289,false,,1.94,1.94
+Randy,Male,9/27/2000,3:04 AM,89831,13.047,true,,2.3,2.3
+Donald,Male,4/6/1988,10:00 AM,122920,5.32,false,,3.15,3.15
+Todd,Male,7/4/1993,6:53 PM,128175,18.473,true,,3.28,3.28
+Daniel,Male,2/29/2016,4:04 AM,77287,13.0,true,,1.98,1.98
+Antonio,Male,6/6/1999,10:54 PM,41928,5.478,true,,1.07,1.07
+Lawrence,Male,7/3/1995,10:55 PM,46378,9.127,false,,1.19,1.19
+Charles,Male,9/3/1997,10:04 AM,148291,6.002,false,,3.8,3.8
+Bobby,Male,8/19/1996,1:16 AM,147842,16.158,true,,3.79,3.79
+Ryan,Male,11/16/2012,1:47 PM,57292,6.01,false,,1.47,1.47
+Joe,Male,12/8/1998,10:28 AM,126120,1.02,false,,3.23,3.23

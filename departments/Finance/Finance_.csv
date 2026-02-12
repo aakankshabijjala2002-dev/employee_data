@@ -1,0 +1,18 @@
+First Name,Gender,Start Date,Last Login Time,Salary,Bonus %,Senior Management,Team
+Alan,,3/3/2014,1:28 PM,40341,17.578,true,Finance
+Irene,,7/14/2015,4:31 PM,100863,4.382,true,Finance
+Victor,,3/10/2011,8:40 PM,84546,10.489,true,Finance
+Gregory,,6/15/1992,5:08 AM,98865,10.628,true,Finance
+Ernest,,1/18/2002,1:51 AM,72145,13.448,true,Finance
+Justin,,4/15/2005,8:43 PM,96978,13.865,false,Finance
+Shirley,,11/16/1990,6:01 PM,67811,12.699,false,Finance
+Teresa,,1/3/1992,3:47 PM,63103,11.378,false,Finance
+Amanda,,3/16/2010,9:17 AM,135118,15.108,false,Finance
+Paul,,2/18/2011,12:23 PM,91462,18.704,false,Finance
+Julie,,5/8/1980,6:31 AM,50529,17.263,false,Finance
+Judy,,7/15/2011,3:38 PM,46829,5.19,true,Finance
+Alice,,4/23/1995,6:35 AM,148339,11.479,true,Finance
+Nicole,,5/2/1981,12:03 PM,41449,4.707,false,Finance
+Bonnie,,1/18/2006,6:52 PM,108946,12.211,false,Finance
+Robert,,5/25/2007,3:17 AM,90998,8.382,false,Finance
+Kenneth,,2/28/1994,10:10 AM,95296,10.146,false,Finance
