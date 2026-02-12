@@ -61,6 +61,11 @@ for dept in dept_data:
                 data = list(reader)
                 fieldnames = reader.fieldnames + ["pct_dpt_salary"]
 
+                fieldnames = list(dict.fromkeys(reader.fieldnames))
+
+                if "pct_dpt_salary" not in fieldnames:
+                    fieldnames.append("pct_dpt_salary")
+
             with open(file_path, "w", newline="") as f:
                 writer = csv.DictWriter(f, fieldnames=fieldnames)
                 writer.writeheader()
